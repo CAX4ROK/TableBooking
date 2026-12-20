@@ -1,0 +1,11 @@
+{
+  "tables": [1, 2, 3, 4, 5],
+  "max_guests": 4,
+  "scenarios": [
+    {"table": 1, "guests": 2, "expected": "Booking confirmed."},
+    {"table": 1, "guests": 2, "expected": "Table is already booked."},
+    {"table": 2, "guests": 5, "expected": "Invalid number of guests."},
+    {"table": 6, "expected": "Invalid table number."},
+    {"table": 5, "guests": 4, "expected": "Booking confirmed."}
+  ]
+}

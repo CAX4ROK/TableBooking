@@ -1,0 +1,6 @@
+ID;Предусловие;Номер столика;Количество гостей;Ожидаемый результат
+TC-01;Столик свободен;1;2;Booking confirmed.
+TC-02;Столик 1 занят;1;2;Table is already booked.
+TC-03;Столик свободен;2;5;Invalid number of guests.
+TC-04;Нет;6;;Invalid table number.
+TC-05;Столик свободен;5;4;Booking confirmed.
